@@ -9,7 +9,7 @@ IFTTT is not a good fit: it cannot upsert by Sync ID or fill LinkedIn / X / Blue
 After each push to `main`, GitHub Actions writes:
 
 ```text
-https://raw.githubusercontent.com/<you>/industry-network/main/sync/catalog.json
+https://raw.githubusercontent.com/kpmarino/industry-network/main/sync/catalog.json
 ```
 
 Shape:
@@ -85,7 +85,7 @@ Share each database with the Notion integration you connect in Make.
 | GitHub | `github_url` |
 | YouTube | `youtube_url` |
 | Source path | `path` |
-| Source URL | `https://github.com/<you>/industry-network/blob/main/{{path}}` |
+| Source URL | `https://github.com/kpmarino/industry-network/blob/main/{{path}}` |
 
 Use three iterators (or three scenarios) so People, Communities, and Events land in the right database.
 

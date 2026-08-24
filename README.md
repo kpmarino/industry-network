@@ -2,6 +2,8 @@
 
 Public markdown vault of **people to follow**, **user groups**, and **cons** in software development and Infosec.
 
+Repo: https://github.com/kpmarino/industry-network
+
 Obsidian is the editor. GitHub is how the notes are shared. Notion is an optional mirror, updated from `sync/catalog.json` (Make, not IFTTT).
 
 This is a learning list of **public professional profiles**. Do not add private emails, phone numbers, or “who to DM” notes.
