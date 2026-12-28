@@ -46,7 +46,7 @@ User groups, meetup series, and local chapters.
 
 ## Git and Notion
 
-This vault is the git repo at `~/Projects/industry-network`. Push to GitHub to share. Make reads `sync/catalog.json` and upserts Notion — see [docs/notion-sync.md](docs/notion-sync.md).
+This vault is the git repo at `~/Projects/Obsidian/industry-network`. Push to GitHub to share. Make reads `sync/catalog.json` and upserts Notion — see [docs/notion-sync.md](docs/notion-sync.md).
 
 ## Suggested path
 

@@ -13,7 +13,7 @@ This is a learning list of **public professional profiles**. Do not add private 
 The git repo **is** the vault:
 
 ```text
-~/Projects/industry-network
+~/Projects/Obsidian/industry-network
 ```
 
 1. Obsidian → **Open folder as vault** → that folder.

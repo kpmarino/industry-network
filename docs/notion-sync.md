@@ -94,7 +94,7 @@ Optional: GitHub webhook in Make instead of a schedule, so Notion updates a minu
 ## Local catalog rebuild
 
 ```bash
-cd ~/Projects/industry-network
+cd ~/Projects/Obsidian/industry-network
 python3 scripts/build_catalog.py
 ```
 

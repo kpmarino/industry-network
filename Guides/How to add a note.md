@@ -45,7 +45,7 @@ Same pattern for OWASP chapters, DEF CON Groups, Google Developer Groups, and Py
 
 ## Git and Notion
 
-After adding notes, commit and push from `~/Projects/industry-network`. GitHub Actions rebuilds `sync/catalog.json` for Make → Notion. Local rebuild:
+After adding notes, commit and push from `~/Projects/Obsidian/industry-network`. GitHub Actions rebuilds `sync/catalog.json` for Make → Notion. Local rebuild:
 
 ```bash
 python3 scripts/build_catalog.py
